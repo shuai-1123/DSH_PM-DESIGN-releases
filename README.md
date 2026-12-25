@@ -6,7 +6,7 @@
 https://github.com/shuai-1123/DSH_PM-DESIGN-releases/releases/download/v0.1.18/pm-design-harness-0.1.18-win32-x64.tgz
 ```
 
-选择安装，完成后重启 DSH。无需提前下载、解压、选择本地路径，也无需 GitHub 登录。此链接是插件包地址，不是 GitHub 仓库首页。
+选择安装，完成后点击「立即启用」，再重启 DSH。无需提前下载、解压、选择本地路径，也无需 GitHub 登录。此链接是插件包地址，不是 GitHub 仓库首页。
 
 若所用 DSH 版本界面只有本地路径选择器，该选择器不能填写网址。可使用支持在线包的 DSH 插件管理界面，或在当前 DSH 配置对应的终端安装：
 
@@ -20,6 +20,4 @@ dsh plugin --profile web add "https://github.com/shuai-1123/DSH_PM-DESIGN-releas
 
 `.tgz` 是首次在线安装包；`.zip` 保留供本地路径安装和插件内整包更新。两者来自同一份 0.1.18 Windows 构建。源码仓库可以私有，公开发行仓库必须保留公开。
 
-## 正式版本
-
-[最新发行版](https://github.com/shuai-1123/DSH_PM-DESIGN-releases/releases/latest)。本仓库用于公开发行安装包；更新清单从 https://pmhub.fun/dsh/updates/latest.json 读取。
+[最新发行版](https://github.com/shuai-1123/DSH_PM-DESIGN-releases/releases/latest)
